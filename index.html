@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anniversary Journal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main class="gift-scene" id="top">
+  <div class="floating-sprig-field" aria-hidden="true">
+    <span class="leaf leaf-one"></span>
+    <span class="leaf leaf-two"></span>
+    <span class="leaf leaf-three"></span>
+    <span class="leaf leaf-four"></span>
+    <span class="leaf leaf-five"></span>
+    <span class="leaf leaf-six"></span>
+    <span class="feather feather-one"></span>
+    <span class="feather feather-two"></span>
+    <span class="feather feather-three"></span>
+    <span class="feather feather-four"></span>
+    <span class="mini-spark mini-one"></span>
+    <span class="mini-spark mini-two"></span>
+    <span class="mini-spark mini-three"></span>
+    <span class="mini-spark mini-four"></span>
+  </div>
+  <div class="falling-particle-layer" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="grain"></div>
+  <div class="orb orb-left"></div><div class="orb orb-right"></div>
+
+  <header class="gift-nav">
+    <a class="monogram" href="#top" aria-label="Return to the beginning">Thewebvue</a>
+    <p>our anniversary <i></i> 2026</p>
+    <nav aria-label="Memory journey">
+      <a href="#memories">the journey</a>
+      <a href="#last-page">last page</a>
+    </nav>
+  </header>
+
+  <section class="letter-stage" id="letter-stage">
+    <div class="storybook-elements" aria-hidden="true">
+      <span class="sun-glow"></span>
+      <span class="floating-heart heart-one">♥</span>
+      <span class="floating-heart heart-two">♥</span>
+      <span class="floating-heart heart-three">♥</span>
+      <span class="cloud cloud-one"></span>
+      <span class="cloud cloud-two"></span>
+      <span class="dragon">
+        <span class="dragon-wing"></span>
+        <span class="dragon-body"></span>
+        <span class="dragon-eye"></span>
+        <span class="dragon-tail"></span>
+      </span>
+      <span class="spark-dust dust-one"></span>
+      <span class="spark-dust dust-two"></span>
+      <span class="spark-dust dust-three"></span>
+    </div>
+    <div class="hero-copy">
+      <p class="eyebrow">a private travel journal</p>
+      <h1>Somewhere between<br /><em>here and forever.</em></h1>
+      <p class="intro">Three places, a thousand small moments, and the person I would choose for every road ahead.</p>
+    </div>
+
+    <button class="envelope-wrap" data-open-letter aria-label="Open your anniversary letter">
+      <span class="botanical botanical-left"><i></i><i></i><b></b></span>
+      <span class="botanical botanical-right"><i></i><i></i><b></b></span>
+      <span class="envelope-shadow"></span>
+      <span class="envelope">
+        <span class="envelope-back"></span>
+        <span class="envelope-letter"><small>for my favorite person</small><strong>always,<br />us.</strong></span>
+        <span class="envelope-front"></span>
+        <span class="envelope-flap"></span>
+        <span class="wax-seal">A <b>R</b></span>
+      </span>
+    </button>
+
+    <button class="open-link" data-open-letter>Open the first page <span>↗</span></button>
+    <div class="heart-pulse-wrap">
+      <button class="heart-pulse-button" data-heart-button aria-label="Open our love burst">
+        <span class="heart-icon">♥</span>
+      </button>
+      <span class="heart-spark spark-one"></span>
+      <span class="heart-spark spark-two"></span>
+      <span class="heart-spark spark-three"></span>
+      <span class="heart-spark spark-four"></span>
+      <span class="heart-spark spark-five"></span>
+      <span class="heart-spark spark-six"></span>
+      <span class="heart-spark spark-seven"></span>
+      <span class="heart-spark spark-eight"></span>
+    </div>
+    <span class="heart-help-text" data-heart-help>click three time's</span>
+    <div class="scroll-cue"><span></span><small>begin slowly</small></div>
+  </section>
+
+  <section class="music-section" id="our-song">
+    <div class="media-intro">
+      <p class="eyebrow">the soundtrack to our story</p>
+      <h2>Play Our Favorite<br /><em>Song</em></h2>
+    </div>
+
+    <div class="vinyl-player">
+      <div class="vinyl-wrapper">
+        <div class="vinyl-record" id="vinyl-record">
+          <div class="vinyl-grooves"></div>
+          <div class="vinyl-label">
+            <span>OUR SONG</span>
+            <div class="vinyl-center-hole"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="player-controls">
+        <button class="play-pause-btn" id="play-pause-btn" aria-label="Play song">
+          <span id="play-icon">▶</span>
+        </button>
+
+        <div class="track-progress">
+          <span class="time" id="current-time">0:00</span>
+          <input type="range" id="seek-slider" value="0" min="0" max="100" step="0.1" />
+          <span class="time" id="duration">0:00</span>
+        </div>
+      </div>
+
+      <audio id="audio-element" src="your-song.mp3" preload="metadata"></audio>
+    </div>
+  </section>
+
+  <section class="memories-section" id="memories">
+    <div class="memory-intro">
+      <div>
+        <p class="eyebrow dark-eyebrow">volume one / our chapters</p>
+        <h2>Keep this little<br /><em>map of us.</em></h2>
+      </div>
+      <p class="intro-copy">Filter through our moments or click any card to view the full photo collection.</p>
+    </div>
+
+    <div class="category-filters">
+      <button class="filter-btn active" data-filter="all">All Moments</button>
+      <button class="filter-btn" data-filter="honeymoon">Honeymoon 💖</button>
+      <button class="filter-btn" data-filter="travel">Travel & Escapes ✈️</button>
+      <button class="filter-btn" data-filter="dates">Coffee & Dates ☕</button>
+      <button class="filter-btn" data-filter="home">Home & Us 🏡</button>
+    </div>
+
+    <div class="journey">
+      <div class="journey-line"><span></span><span></span><span></span></div>
+
+      <!-- Memory Entry 01: Honeymoon -->
+      <article class="memory-entry" data-category="honeymoon">
+        <div class="memory-meta">
+          <span class="memory-number">01</span>
+          <span class="memory-place">Parga, Greece</span>
+          <span class="memory-date">June 14, 2022</span>
+        </div>
+        <button class="photo-trigger wide-photo" 
+                data-lightbox 
+                data-caption="Honeymoon in Parga, Greece"
+                data-gallery='["https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80"]'>
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Honeymoon in Parga" />
+          <span class="photo-label">View Honeymoon Album (3 Photos) <b>+</b></span>
+        </button>
+        <div class="memory-copy">
+          <p class="script-note">the long way to the sea</p>
+          <h3>We were never in a hurry.</h3>
+          <p>Salt air, endless sea, and our first chapter as newlyweds.</p>
+        </div>
+      </article>
+
+      <!-- Memory Entry 02: Travel -->
+      <article class="memory-entry" data-category="travel">
+        <div class="memory-meta">
+          <span class="memory-number">02</span>
+          <span class="memory-place">Road Trip / The Mountain Road</span>
+          <span class="memory-date">August 27, 2024</span>
+        </div>
+        <div class="entry-split road-split">
+          <button class="photo-trigger road-photo" 
+                  data-lightbox 
+                  data-caption="The mountain road sunset"
+                  data-gallery='["https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1476514525535-ce74f452893a?auto=format&fit=crop&w=1200&q=80"]'>
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80" alt="Road trip at sunset" />
+            <span class="photo-label">View Travel Album <b>+</b></span>
+          </button>
+          <div class="memory-copy">
+            <p class="script-note">wherever the light leads</p>
+            <h3>Still my favorite view.</h3>
+            <p>We pulled over before the sun disappeared.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Memory Entry 03: Dates -->
+      <article class="memory-entry" data-category="dates">
+        <div class="memory-meta">
+          <span class="memory-number">03</span>
+          <span class="memory-place">Paris, France</span>
+          <span class="memory-date">October 03, 2023</span>
+        </div>
+        <div class="entry-split">
+          <div class="memory-copy">
+            <p class="script-note">two coffees, one window</p>
+            <h3>Rain looked good on us.</h3>
+            <p>We made a morning last an entire afternoon.</p>
+          </div>
+          <button class="photo-trigger portrait-photo" 
+                  data-lightbox 
+                  data-caption="Rainy Coffee Date in Paris"
+                  data-gallery='["https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80"]'>
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80" alt="Paris Cafe" />
+            <span class="photo-label">View Date Album <b>+</b></span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Memory Entry 04: Home -->
+      <article class="memory-entry" data-category="home">
+        <div class="memory-meta">
+          <span class="memory-number">04</span>
+          <span class="memory-place">Home is the ordinary</span>
+          <span class="memory-date">Everyday life</span>
+        </div>
+        <button class="photo-trigger wide-photo" 
+                data-lightbox 
+                data-caption="Everyday life, every room has a little story"
+                data-gallery='["https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80"]'>
+          <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80" alt="Home memories" />
+          <span class="photo-label">View Home Album <b>+</b></span>
+        </button>
+        <div class="memory-copy">
+          <p class="script-note">the table, the windows, the quiet</p>
+          <h3>Home became a feeling.</h3>
+          <p>Even the ordinary is softer when you are there.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="media-section video-section" id="short-film">
+    <div class="media-intro">
+      <p class="eyebrow">moving memories</p>
+      <h2>A Short Film<br /><em>Just for You</em></h2>
+    </div>
+    <div class="video-wrapper">
+      <video controls poster="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80">
+        <source src="your-video.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </section>
+
+  <section class="story-archive" id="story-archive">
+    <div class="archive-header">
+      <div>
+        <p class="eyebrow dark-eyebrow">volume two / the living archive</p>
+        <h2>Our story, in little<br /><em>chapters.</em></h2>
+      </div>
+      <div class="archive-copy">
+        <p>Each place gave us a pause. Each pause became a map. Each map became a reason to keep going.</p>
+      </div>
+    </div>
+
+  <div class="chapter-grid">
+  <article class="chapter-card chapter-featured scroll-reveal revealed">
+    <span class="chapter-index">chapter 01</span>
+    <h3>The honeymoon</h3>
+    <p>Sea air, slow breakfasts, and the beautiful feeling of walking into something new together.</p>
+    <button class="chapter-button" data-lightbox data-caption="The honeymoon chapter" data-gallery='["https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80"]'>open collection <span>↗</span></button>
+  </article>
+
+  <article class="chapter-card scroll-reveal revealed">
+    <span class="chapter-index">chapter 02</span>
+    <h3>Roads and roads home</h3>
+    <p>Every detour became a conversation, every stop a reminder that home can move with us.</p>
+    <button class="chapter-button" data-lightbox data-caption="Roads and roads home" data-gallery='["https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80"]'>open collection <span>↗</span></button>
+  </article>
+
+  <article class="chapter-card scroll-reveal revealed">
+    <span class="chapter-index">chapter 03</span>
+    <h3>Coffee, rain and Paris</h3>
+    <p>One city, two people, and a thousand tiny things that felt like forever.</p>
+    <button class="chapter-button" data-lightbox data-caption="Coffee, rain and Paris" data-gallery='["https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80"]'>open collection <span>↗</span></button>
+  </article>
+</div>
+    <div class="mini-timeline">
+      <div class="timeline-row">
+        <span class="timeline-year">2022</span>
+        <span class="timeline-node"></span>
+        <div>
+          <p class="timeline-place">Parga</p>
+          <p class="timeline-copy">The first time we learned to build a place from the in-between.</p>
+        </div>
+      </div>
+      <div class="timeline-row">
+        <span class="timeline-year">2023</span>
+        <span class="timeline-node"></span>
+        <div>
+          <p class="timeline-place">Paris</p>
+          <p class="timeline-copy">A city where everything felt softer, slower, and more ours.</p>
+        </div>
+      </div>
+      <div class="timeline-row">
+        <span class="timeline-year">2024</span>
+        <span class="timeline-node"></span>
+        <div>
+          <p class="timeline-place">The Road</p>
+          <p class="timeline-copy">The light did not move, but our story did — gently, beautifully.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="romance-extended">
+    <div class="romance-header">
+      <p class="eyebrow dark-eyebrow">the little language of us</p>
+      <h2>Our love is made of<br /><em>ordinary miracles.</em></h2>
+    </div>
+
+    <div class="romance-grid">
+      <article class="romance-card romance-card-large">
+        <span class="chapter-index">our daily ritual</span>
+        <h3>Morning light</h3>
+        <p>Every morning begins with one unspoken promise: that we are still choosing each other, slowly and warmly.</p>
+        <div class="mini-list">
+          <span>coffee</span>
+          <span>one look</span>
+          <span>one question</span>
+        </div>
+      </article>
+
+      <article class="romance-card">
+        <span class="chapter-index">our promise</span>
+        <h3>Still choosing us</h3>
+        <p>Not always in the big things, but in the small decisions that make a life feel safe.</p>
+      </article>
+
+      <article class="romance-card">
+        <span class="chapter-index">our next chapter</span>
+        <h3>Dreams before they arrive</h3>
+        <p>There is a bright home waiting for us where the windows catch the last of the evening.</p>
+      </article>
+    </div>
+
+    <div class="promise-strip">
+      <div>
+        <span class="promise-number">01</span>
+        <span class="promise-text">Keep laughing through the ordinary</span>
+      </div>
+      <div>
+        <span class="promise-number">02</span>
+        <span class="promise-text">Choose kindness before speed</span>
+      </div>
+      <div>
+        <span class="promise-number">03</span>
+        <span class="promise-text">Find a home in each other</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="last-page" id="last-page">
+    <div class="last-page-mark">Thewebvue</div>
+    <p class="eyebrow">the last page, for now</p>
+    <h2>Home is still<br /><em>wherever you are.</em></h2>
+    <div class="rule"></div>
+    <p class="final-note">Happy anniversary, my love. Thank you for every detour, every ordinary Tuesday, and every horizon we have not reached yet. I love the life we are making — one beautiful little memory at a time.</p>
+    <button class="note-button" data-note-toggle aria-expanded="false">There is one more thing <span>+</span></button>
+    <p class="hidden-note" data-hidden-note>Pack light. I already have the map, and I will always save you the window seat.</p>
+    <a class="back-to-top" href="#top">return to the beginning <span>↑</span></a>
+  </section>
+
+  <footer class="gift-footer"><span>made for our next chapter</span><span>with love <i></i> always</span><span>01 / 01</span></footer>
+
+  <div class="letter-overlay" data-letter-overlay aria-hidden="true">
+    <article class="letter-card">
+      <button class="close-letter" data-close-letter aria-label="Close letter">×</button>
+      <p class="eyebrow">my dearest love</p>
+      <h2>Every version of<br /><em>us is my favorite.</em></h2>
+      <p class="letter-copy">Thank you for the quiet mornings, the wrong turns, and the laughter that caught us by surprise. I would choose you in every lifetime, in every city, on every road home.</p>
+      <div class="signature">forever yours <span>—</span></div>
+      <p class="letter-date">June 01, 2026 / with all my love</p>
+      <button class="continue-button" data-enter-memories>Continue to our memories <span>↓</span></button>
+    </article>
+  </div>
+
+  <div class="lightbox" data-lightbox-view aria-hidden="true">
+    <button class="lightbox-prev" data-lightbox-prev aria-label="Previous image">‹</button>
+    <button class="lightbox-next" data-lightbox-next aria-label="Next image">›</button>
+    <button class="lightbox-close" data-close-lightbox aria-label="Close photograph">close <span>×</span></button>
+    <figure>
+      <img data-lightbox-image src="" alt="" />
+      <figcaption data-lightbox-caption></figcaption>
+    </figure>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
